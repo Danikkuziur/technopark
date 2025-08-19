@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="other.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="authorization">
+        <h1>Авторизация</h1>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="mail">Почта: </label>
+                <input type="text"id="mail" name="mail" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Пароль: </label>
+                <input type="text"id="password" name="password" required>
+            </div>
+            <button type="submit" id="submit">Войти</button>
+        </form>
+
+        <div id="message"></div>
+        <div class="auth-links">
+            <p>Уже еть аккаунт? <a href="registration.html">Зарегистрируйся</a></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

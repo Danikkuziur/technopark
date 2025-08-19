@@ -1,0 +1,353 @@
+@font-face {
+  font-family: MontserratBold;
+  src: url(Montserrat-Bold.ttf);
+}
+@font-face {
+  font-family: MontserratItalic;
+  src: url(Montserrat-Italic.ttf);
+}
+@font-face {
+  font-family: MontserratMedium;
+  src: url(Montserrat-Medium.ttf);
+}
+@font-face {
+  font-family: MontserratRegular;
+  src: url(Montserrat-Regular.ttf);
+}
+@font-face {
+  font-family: MontserratSemiBold;
+  src: url(Montserrat-SemiBold.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.Vector {
+  width: 100%;
+}
+
+:root {
+  --ColorRed: rgba(255, 0, 0, 1);
+  --ColorGray: rgba(217, 217, 217, 1);
+}
+
+.NavBar {
+  height: 15vh;
+}
+
+.NavBar_ul {
+  list-style: none;
+}
+.NavBar_ul li a::after {
+  content: "";
+  width: 0;
+  height: 5px;
+  -webkit-transition: 0.5s;
+  transition: 0.5s;
+  display: block;
+  border-radius: 5px;
+}
+.NavBar_ul li a:hover::after {
+  content: "";
+  width: 100%;
+  background-color: var(--ColorRed);
+}
+
+.NavBar_ul li a, .NavBar_ul li {
+  font-family: MontserratMedium;
+  text-decoration: none;
+  color: black;
+  font-size: 1.25rem;
+}
+.NavBar_ul li a img, .NavBar_ul li img {
+  margin-right: 2vh;
+}
+
+.line_NavBar {
+  height: 2px;
+  width: 100vw;
+  background-color: black;
+}
+
+.ImgHeader {
+  width: 35vw;
+}
+
+.Text__Header-1 {
+  width: 150%;
+  font-family: MontserratBold;
+  font-size: 5rem;
+}
+
+.Text__Header-2 {
+  font-family: MontserratMedium;
+  font-size: 1.5rem;
+  line-height: 1.5rem;
+}
+
+.Vector__header-1 {
+  position: absolute;
+  margin-top: -30rem;
+}
+
+.Vector__header-2 {
+  position: absolute;
+  margin-top: -40rem;
+  margin-left: 93%;
+}
+
+@media (width > 370px) and (width < 600px) {
+  .NavBar_ul li a, .NavBar_ul li {
+    font-size: 0.5rem;
+  }
+}
+@media (width > 600px) and (width < 840px) {
+  .NavBar_ul li a, .NavBar_ul li {
+    font-size: 0.75rem;
+  }
+}
+@media (width > 370px) and (width < 720px) {
+  .Text__Header-1 {
+    font-size: 1rem;
+  }
+  .Text__Header-2 {
+    font-size: 0.75rem;
+    line-height: 0.75rem;
+    width: 150%;
+  }
+  .Vector__header-1 {
+    width: 50px;
+    margin-top: -50vh;
+  }
+  .Vector__header-2 {
+    display: none;
+  }
+  .NavBar_ul > li > img {
+    width: 30px;
+  }
+}
+.main4 {
+  overflow-y: hidden;
+  margin-bottom: 30vh !important;
+}
+
+.MainText_main4 {
+  font: 5rem MontserratBold;
+}
+
+.Contact__main4 {
+  background: var(--ColorGray);
+  border-radius: 40px;
+  height: 45vh;
+  width: 20vw;
+}
+.GroupContacts__main4 > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 120vh;
+}
+.Contact__main4 a {
+  color: black;
+  overflow: hidden;
+}
+
+
+.Contact__main4 > img {
+  width: 70%;
+  height: 60%;
+  border-radius: 28px;
+}
+
+.Contact__main4 p {
+  margin: 0;
+  padding: 0;
+}
+
+.Contact__Name {
+  font: 2rem MontserratRegular;
+}
+
+.Contact__Phone {
+  height: 40px;
+  font: 1rem MontserratRegular;
+}
+
+#okno__contact-1:target, #okno__contact-2:target,
+#okno__contact-3:target, #okno__contact-4:target {
+  overflow: hidden;
+  opacity: 1;
+  transition: 0.4s;
+}
+
+#okno__contact-1, #okno__contact-2, #okno__contact-3, #okno__contact-4 {
+  opacity: 0;
+  width: 10vw;
+  height: 7.5vh;
+  transition: 0.4s;
+}
+#okno__contact-1 button, #okno__contact-2 button, #okno__contact-3 button, #okno__contact-4 button {
+  width: 10vw;
+  height: 7.5vh;
+  border: 0;
+  border-radius: 40px;
+  background-color: var(--ColorRed);
+  color: white;
+  text-decoration: none;
+  transition: 0.4s;
+}
+
+footer {
+  margin-top: 20vh;
+}
+
+.footer__after {
+  width: 30vw;
+  height: 30vh;
+  border-radius: 10px;
+  background-color: var(--ColorGray);
+  margin-left: 35vw;
+  margin-top: -25vh;
+  position: absolute;
+}
+.footer__after p {
+  height: 50%;
+  font: 1.5rem MontserratSemiBold;
+  width: 60%;
+  text-align: center;
+}
+
+.Button__after-1, .Button__after-2 {
+  width: 40%;
+  border-radius: 5px;
+  border: none;
+  font: 1.25rem MontserratMedium;
+  height: 60%;
+}
+
+.Button__after-1 {
+  background-color: white;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.Button__after-1:hover {
+  transition: 0.3s;
+  filter: drop-shadow(0 0 30px white);
+}
+
+.Button__after-2 {
+  color: white;
+  background-color: var(--ColorRed);
+  transition: 0.3s;
+}
+
+.Button__after-2:hover {
+  transition: 0.3s;
+  filter: drop-shadow(0 0 15px var(--ColorRed));
+}
+
+.footer__before {
+  margin-top: -3vh;
+  background-color: var(--ColorRed);
+  height: 50vh;
+}
+
+.lineFooter__before {
+  height: 4px;
+  width: 80%;
+  background-color: white;
+}
+
+.footerUl__before-1 {
+  width: 80%;
+}
+.footerUl__before-1 div {
+  color: white;
+  font: 1.5rem MontserratMedium;
+}
+
+.GroupText__footerUl {
+  width: 65%;
+  margin: 0;
+  list-style: none;
+}
+.GroupText__footerUl a {
+  color: white;
+  text-decoration: none;
+  font: 1.25rem MontserratMedium;
+}
+.GroupText__footerUl li a::after {
+  content: "";
+  width: 0;
+  display: block;
+  height: 3px;
+  -webkit-transition: 0.5s;
+  transition: 0.5s;
+  border-radius: 5px;
+}
+.GroupText__footerUl li a:hover::after {
+  content: "";
+  width: 100%;
+  background-color: white;
+}
+
+.textFooterUl-1 {
+  color: white;
+  width: 65vw;
+}
+
+.GroupText__footerUl-2 {
+  width: 15vw;
+}
+.GroupText__footerUl-2 img {
+  transition: 0.3s;
+  width: 1.5vw;
+}
+.GroupText__footerUl-2 img:hover {
+  width: 2.5vw;
+  filter: drop-shadow(0 0 10px white);
+}
+
+@media (width > 370px) and (width < 720px) {
+  .footer__after {
+    margin-top: -10vh;
+    margin-left: 25vw;
+    width: 50vw !important;
+  }
+  .footer__after p {
+    font-size: 1rem;
+    width: 80%;
+  }
+  .GroupButton__after button {
+    font-size: 1rem;
+  }
+  .footerUl__before-1 div {
+    font-size: 1rem;
+  }
+  .GroupText__footerUl {
+    width: 75%;
+  }
+  .GroupText__footerUl li a {
+    font-size: 0.75rem;
+  }
+  .footerUl__before-2 {
+    align-items: center;
+  }
+  .textFooterUl-1 {
+    padding: 0;
+    margin: 0;
+  }
+  .GroupText__footerUl-2 {
+    width: 40%;
+  }
+  .GroupText__footerUl-2 a img {
+    width: 25px;
+  }
+}
